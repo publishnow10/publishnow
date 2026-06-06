@@ -10,8 +10,8 @@ id = "019e987e-cb5e-3b3f-c37d-be3bf4ada806"
 dashboard_url = "https://connect.posit.cloud/publishnow/content/019e987e-cb5e-3b3f-c37d-be3bf4ada806"
 direct_url = "https://019e987e-cb5e-3b3f-c37d-be3bf4ada806.share.connect.posit.cloud"
 logs_url = "https://connect.posit.cloud/publishnow/content/019e987e-cb5e-3b3f-c37d-be3bf4ada806/history"
-deployed_at = "2026-06-05T22:30:10.072Z"
-bundle_id = "019e99e8-4745-70ab-cc6e-86ee48e178c5"
+deployed_at = "2026-06-06T12:16:13.403Z"
+bundle_id = "019e9cdc-860c-0eb4-c36b-a17bd777f97f"
 files = [
     ".posit/publish/Publish Now-15BO.toml",
     ".posit/publish/deployments/deployment-6VAP.toml",
