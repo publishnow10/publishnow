@@ -1,737 +1,469 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>Publish Now - We DO</title>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <meta content="" name="keywords" />
-    <meta content="" name="description" />
 
-    <!-- Favicon -->
-    <link href="img/favicon.ico" rel="icon" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="VaultEdge - Premium financial planning and investment management HTML template">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-    <!-- Google Web Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+    <title>VaultEdge - Financial Planning &amp; Investment HTML Template</title>
 
-    <!-- Icon Font Stylesheet -->
-    <link
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
-      rel="stylesheet"
-    />
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css"
-      rel="stylesheet"
-    />
+    <link rel="icon" href="img/core-img/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/custom-override.css">
+</head>
 
-    <!-- Libraries Stylesheet -->
-    <link href="lib/animate/animate.min.css" rel="stylesheet" />
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
-
-    <!-- Customized Bootstrap Stylesheet -->
-    <link href="css/bootstrap.min.css" rel="stylesheet" />
-
-    <!-- Template Stylesheet -->
-    <link href="css/style.css" rel="stylesheet" />
-  </head>
-
-  <body>
-    <!-- Spinner Start -->
-    <div
-      id="spinner"
-      class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center"
-    >
-      <div class="spinner-grow text-primary" role="status"></div>
+<body>
+    <!-- Preloader -->
+    <div class="preloader d-flex align-items-center justify-content-center">
+        <div class="lds-ellipsis"><div></div><div></div><div></div><div></div></div>
     </div>
-    <!-- Spinner End -->
 
-    <!-- Topbar Start -->
-    <div class="container-fluid bg-dark text-light p-0">
-      <div class="row gx-0 d-none d-lg-flex">
-        <div class="col-lg-7 px-5 text-start">
-          <div class="h-100 d-inline-flex align-items-center me-4">
-            <small class="fa fa-map-marker-alt text-primary me-2"></small>
-            <small>123 Street, Global</small>
-          </div>
-          <div class="h-100 d-inline-flex align-items-center">
-            <small class="far fa-clock text-primary me-2"></small>
-            <small>Mon - Fri : 09.00 AM - 09.00 PM</small>
-          </div>
+    <!-- ===== NAVBAR (single dark bar, logo left, nav center, CTA right) ===== -->
+    <header class="ve-header" id="ve-sticky">
+        <div class="container-fluid ve-nav-wrap">
+            <!-- Logo -->
+            <div class="ve-logo">
+                <a href="index.html">
+                    <span class="ve-logo-icon">V</span>
+                    <span class="ve-logo-text">Vault<strong>Edge</strong></span>
+                </a>
+            </div>
+
+            <!-- Nav Links -->
+            <nav class="ve-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li class="has-drop">
+                        <a href="about.html">About <i class="fa fa-angle-down"></i></a>
+                        <ul class="ve-dropdown">
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="services.html">Our Services</a></li>
+                            <li><a href="elements.html">UI Elements</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="services.html">Services</a></li>
+                    <li class="has-drop">
+                        <a href="#">Solutions <i class="fa fa-angle-down"></i></a>
+                        <ul class="ve-dropdown">
+                            <li><a href="#">Wealth Management</a></li>
+                            <li><a href="#">Retirement Plans</a></li>
+                            <li><a href="#">Tax Advisory</a></li>
+                            <li><a href="#">Risk Analysis</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="post.html">Insights</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- CTA -->
+            <div class="ve-nav-cta">
+                <a href="contact.html" class="ve-cta-btn">Get Started <i class="fa fa-arrow-right"></i></a>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button class="ve-toggler" id="ve-toggle">
+                <span></span><span></span><span></span>
+            </button>
         </div>
-        <div class="col-lg-5 px-5 text-end">
-          <div class="h-100 d-inline-flex align-items-center me-4">
-            <small class="fa fa-phone-alt text-primary me-2"></small>
-            <small>+20 101 257 2577</small>
-          </div>
-          <div class="h-100 d-inline-flex align-items-center mx-n2">
-            <a
-              class="btn btn-square btn-link rounded-0 border-0 border-end border-secondary"
-              href=""
-              ><i class="fab fa-facebook-f"></i
-            ></a>
-            <a
-              class="btn btn-square btn-link rounded-0 border-0 border-end border-secondary"
-              href=""
-              ><i class="fab fa-twitter"></i
-            ></a>
-            <a
-              class="btn btn-square btn-link rounded-0 border-0 border-end border-secondary"
-              href=""
-              ><i class="fab fa-linkedin-in"></i
-            ></a>
-            <a class="btn btn-square btn-link rounded-0" href=""
-              ><i class="fab fa-instagram"></i
-            ></a>
-          </div>
+
+        <!-- Mobile Menu -->
+        <div class="ve-mobile-menu" id="ve-mobile-menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="#">Solutions</a></li>
+                <li><a href="post.html">Insights</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
         </div>
-      </div>
+    </header>
+
+    <!-- ===== HERO: Split layout — left text, right image panel ===== -->
+    <section class="ve-hero">
+        <!-- Left Panel -->
+        <div class="ve-hero-left">
+            <span class="ve-hero-badge">Trusted Since 2012 &nbsp;·&nbsp; 50,000+ Clients</span>
+            <h1>Grow Your <span class="ve-highlight">Wealth</span><br>With Confidence</h1>
+            <p>VaultEdge delivers intelligent, data-driven investment strategies and personalised financial guidance to help you reach every milestone.</p>
+            <div class="ve-hero-btns">
+                <a href="services.html" class="ve-btn-primary">Explore Services</a>
+                <a href="about.html" class="ve-btn-ghost">Learn More</a>
+            </div>
+            <!-- Quick Stats Row -->
+            <div class="ve-hero-stats">
+                <div class="ve-stat">
+                    <strong>$4.2B+</strong>
+                    <span>Assets Managed</span>
+                </div>
+                <div class="ve-stat-divider"></div>
+                <div class="ve-stat">
+                    <strong>97%</strong>
+                    <span>Client Satisfaction</span>
+                </div>
+                <div class="ve-stat-divider"></div>
+                <div class="ve-stat">
+                    <strong>12+</strong>
+                    <span>Years Experience</span>
+                </div>
+            </div>
+        </div>
+        <!-- Right Panel: overlapping image cards -->
+        <div class="ve-hero-right">
+            <div class="ve-hero-img-main bg-img" style="background-image:url(img/bg-img/1.jpg);"></div>
+            <div class="ve-hero-img-accent bg-img" style="background-image:url(img/bg-img/3.jpg);"></div>
+            <!-- Floating card -->
+            <div class="ve-float-card">
+                <i class="fa fa-line-chart"></i>
+                <div>
+                    <strong>+18.4%</strong>
+                    <span>Annual Returns</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MARQUEE TRUST BAR ===== -->
+    <div class="ve-trust-bar">
+        <div class="ve-trust-inner">
+            <span><i class="fa fa-shield"></i> Bank-Grade Security</span>
+            <span><i class="fa fa-check-circle"></i> SEC Registered</span>
+            <span><i class="fa fa-users"></i> 50,000+ Clients Worldwide</span>
+            <span><i class="fa fa-lock"></i> 256-bit Encryption</span>
+            <span><i class="fa fa-trophy"></i> Award Winning Advisory</span>
+            <span><i class="fa fa-globe"></i> 30+ Countries Served</span>
+            <span><i class="fa fa-shield"></i> Bank-Grade Security</span>
+            <span><i class="fa fa-check-circle"></i> SEC Registered</span>
+            <span><i class="fa fa-users"></i> 50,000+ Clients Worldwide</span>
+            <span><i class="fa fa-lock"></i> 256-bit Encryption</span>
+        </div>
     </div>
-    <!-- Topbar End -->
 
-    <!-- Navbar Start -->
-    <nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top p-0">
-      <a
-        href="index.html"
-        class="navbar-brand d-flex align-items-center border-end px-4 px-lg-5"
-      >
-        <h2 class="m-0">
-          <i class="fa fa-car text-primary me-2"></i>Publish Now
-        </h2>
-      </a>
-      <button
-        type="button"
-        class="navbar-toggler me-4"
-        data-bs-toggle="collapse"
-        data-bs-target="#navbarCollapse"
-      >
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarCollapse">
-        <div class="navbar-nav ms-auto p-4 p-lg-0">
-          <a href="index.html" class="nav-item nav-link active">Home</a>
-          <a href="about.html" class="nav-item nav-link">About</a>
-          <a href="services.html" class="nav-item nav-link">Services</a>
-          <a href="contact.html" class="nav-item nav-link">Contact</a>
+    <!-- ===== SERVICES GRID (new card layout) ===== -->
+    <section class="ve-section ve-services-section">
+        <div class="container">
+            <div class="ve-section-header text-center">
+                <span class="ve-section-tag">What We Offer</span>
+                <h2>Comprehensive Financial <span>Solutions</span></h2>
+                <p>From wealth building to retirement security — we cover every stage of your financial journey.</p>
+            </div>
+            <div class="ve-services-grid">
+                <div class="ve-service-card wow fadeInUp" data-wow-delay="100ms">
+                    <div class="ve-service-icon"><i class="icon-profits"></i></div>
+                    <h4>Investment Planning</h4>
+                    <p>Tailored portfolios built around your goals, risk appetite, and investment horizon.</p>
+                    <a href="services.html" class="ve-card-link">Learn more <i class="fa fa-long-arrow-right"></i></a>
+                </div>
+                <div class="ve-service-card wow fadeInUp" data-wow-delay="200ms">
+                    <div class="ve-service-icon"><i class="icon-money-1"></i></div>
+                    <h4>Wealth Management</h4>
+                    <p>Holistic strategies to preserve, grow, and transfer your wealth across generations.</p>
+                    <a href="services.html" class="ve-card-link">Learn more <i class="fa fa-long-arrow-right"></i></a>
+                </div>
+                <div class="ve-service-card wow fadeInUp" data-wow-delay="300ms">
+                    <div class="ve-service-icon"><i class="icon-coin"></i></div>
+                    <h4>Retirement Plans</h4>
+                    <p>Secure your future with structured pension plans, annuities, and long-term savings.</p>
+                    <a href="services.html" class="ve-card-link">Learn more <i class="fa fa-long-arrow-right"></i></a>
+                </div>
+                <div class="ve-service-card wow fadeInUp" data-wow-delay="400ms">
+                    <div class="ve-service-icon"><i class="icon-smartphone-1"></i></div>
+                    <h4>Tax Advisory</h4>
+                    <p>Smart tax-efficient strategies to maximise your returns and stay fully compliant.</p>
+                    <a href="services.html" class="ve-card-link">Learn more <i class="fa fa-long-arrow-right"></i></a>
+                </div>
+                <div class="ve-service-card wow fadeInUp" data-wow-delay="500ms">
+                    <div class="ve-service-icon"><i class="icon-diamond"></i></div>
+                    <h4>Risk Management</h4>
+                    <p>Identify, assess, and mitigate financial risks with expert guidance and analysis.</p>
+                    <a href="services.html" class="ve-card-link">Learn more <i class="fa fa-long-arrow-right"></i></a>
+                </div>
+                <div class="ve-service-card wow fadeInUp" data-wow-delay="600ms">
+                    <div class="ve-service-icon"><i class="icon-piggy-bank"></i></div>
+                    <h4>Savings Goals</h4>
+                    <p>Set, track, and achieve your savings milestones with automated, goal-based tools.</p>
+                    <a href="services.html" class="ve-card-link">Learn more <i class="fa fa-long-arrow-right"></i></a>
+                </div>
+            </div>
         </div>
-      </div>
-    </nav>
-    <!-- Navbar End -->
+    </section>
 
-    <!-- Carousel Start -->
-    <div class="container-fluid p-0 my-6 mt-0 wow fadeIn" data-wow-delay="0.1s">
-      <div id="header-carousel" class="carousel slide" data-bs-ride="carousel">
-        <div class="carousel-inner">
-          <div class="carousel-item active">
-            <img class="w-100" src="img/carousel-1.jpg" alt="Image" />
-            <div class="carousel-caption">
-              <div class="container">
-                <div class="row justify-content-center">
-                  <div class="col-lg-7">
-                    <h1 class="display-2 text-light mb-5 animated slideInDown">
-                      Publish NOW in Top Tier Medical Journals
-                    </h1>
-                    <a href="" class="btn btn-primary py-sm-3 px-sm-5"
-                      >Learn More</a
-                    >
-                    <a href="" class="btn btn-light py-sm-3 px-sm-5 ms-3"
-                      >Our Services</a
-                    >
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- Carousel End -->
-
-    <!-- About Start -->
-    <div class="container-fluid py-6">
-      <div class="container">
-        <div class="row g-5">
-          <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-            <div
-              class="position-relative overflow-hidden ps-5 pt-5 h-100"
-              style="min-height: 400px"
-            >
-              <img
-                class="position-absolute w-100 h-100"
-                src="img/about-1.jpg"
-                alt=""
-                style="max-width:80%; height: 600px;"
-              />
-              <img
-                class="position-absolute top-0 start-0 bg-white pe-3 pb-3"
-                src="img/about-2.jpg"
-                alt=""
-                style="width: 150px; height: 150px"
-              />
-            </div>
-          </div>
-          <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
-            <div class="h-100">
-              <h6 class="text-primary text-uppercase mb-2">About Us</h6>
-              <h1 class="display-6 mb-4">
-                We Help Researchers Publish their Research in Top Tier Medical Journals & Earn Professional
-                Credentials
-              </h1>
-              <p>
-                Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit.
-                Aliqu diam amet diam et eos. Clita erat ipsum et lorem et sit,
-                sed stet lorem sit clita duo justo magna dolore erat amet
-              </p>
-              <p class="mb-4">
-                Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit.
-                Aliqu diam amet diam et eos. Clita erat ipsum et lorem et sit,
-                sed stet lorem sit clita duo justo magna dolore erat amet
-              </p>
-              <div class="row g-2 mb-4 pb-2">
-                <div class="col-sm-6">
-                  <i class="fa fa-check text-primary me-2"></i>Industry
-                  Certified
-                </div>
-                <div class="col-sm-6">
-                  <i class="fa fa-check text-primary me-2"></i>Live Case Studies
-                </div>
-                <div class="col-sm-6">
-                  <i class="fa fa-check text-primary me-2"></i>Flexible Learning
-                </div>
-                <div class="col-sm-6">
-                  <i class="fa fa-check text-primary me-2"></i>Expert
-                  Instructors
-                </div>
-              </div>
-              <div class="row g-4">
-                <div class="col-sm-6">
-                  <a class="btn btn-primary py-3 px-5" href="">Read More</a>
-                </div>
-                <div class="col-sm-6">
-                  <a
-                    class="d-inline-flex align-items-center btn btn-outline-primary border-2 p-2"
-                    href="tel:+201012572577"
-                  >
-                    <span class="flex-shrink-0 btn-square bg-primary">
-                      <i class="fa fa-phone-alt text-white"></i>
-                    </span>
-                    <span class="px-3">+20 101 257 2577</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- About End -->
-
-    <!-- Services Start -->
-    <div class="container-fluid courses my-6 py-6 pb-0">
-      <div class="container">
-        <div
-          class="text-center mx-auto mb-5 wow fadeInUp"
-          data-wow-delay="0.1s"
-          style="max-width: 500px"
-        >
-          <h6 class="text-primary text-uppercase mb-2"> Services</h6>
-          <h1 class="display-6 mb-4">
-            Our Services Upskill You
-          </h1>
-        </div>
-        <div class="row g-4 justify-content-center">
-          <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-            <div
-              class="courses-item d-flex flex-column bg-white overflow-hidden h-100"
-            >
-              <div class="text-center p-4 pt-0">
-                <div
-                  class="d-inline-block bg-primary text-white fs-5 py-1 px-4 mb-4"
-                >
-                  $99
-                </div>
-                <h5 class="mb-3">Statistical analysis </h5>
-                <p>
-                  State of the art statistical analysis.
-                </p>
-                <ol class="breadcrumb justify-content-center mb-0">
-                  <li class="breadcrumb-item small">
-                    <i class="fa fa-signal text-primary me-2"></i>Beginner
-                  </li>
-                  <li class="breadcrumb-item small">
-                    <i class="fa fa-calendar-alt text-primary me-2"></i>3 Week
-                  </li>
-                </ol>
-              </div>
-              <div class="position-relative mt-auto">
-                <img class="img-fluid" src="img/courses-1.jpg" alt="" />
-                <div class="courses-overlay">
-                  <a class="btn btn-outline-primary border-2" href=""
-                    >Read More</a
-                  >
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-            <div
-              class="courses-item d-flex flex-column bg-white overflow-hidden h-100"
-            >
-              <div class="text-center p-4 pt-0">
-                <div
-                  class="d-inline-block bg-primary text-white fs-5 py-1 px-4 mb-4"
-                >
-                  $99
-                </div>
-                <h5 class="mb-3">Publishing</h5>
-                <p>
-                  Preparing and publishing your manuscript in top teir medical journal indexed in MEDLINE and/or Embase.
-                </p>
-                <ol class="breadcrumb justify-content-center mb-0">
-                  <li class="breadcrumb-item small">
-                    <i class="fa fa-signal text-primary me-2"></i>Beginner
-                  </li>
-                  <li class="breadcrumb-item small">
-                    <i class="fa fa-calendar-alt text-primary me-2"></i>3 Week
-                  </li>
-                </ol>
-              </div>
-              <div class="position-relative mt-auto">
-                <img class="img-fluid" src="img/courses-2.jpg" alt="" />
-                <div class="courses-overlay">
-                  <a class="btn btn-outline-primary border-2" href=""
-                    >Read More</a
-                  >
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <div
-              class="courses-item d-flex flex-column bg-white overflow-hidden h-100"
-            >
-              <div class="text-center p-4 pt-0">
-                <div
-                  class="d-inline-block bg-primary text-white fs-5 py-1 px-4 mb-4"
-                >
-                  $99
-                </div>
-                <h5 class="mb-3">Study Protocol</h5>
-                <p>
-                  Developing initial research ideas and designing robust, methodologically sound studies
-                </p>
-                <ol class="breadcrumb justify-content-center mb-0">
-                  <li class="breadcrumb-item small">
-                    <i class="fa fa-signal text-primary me-2"></i>Beginner
-                  </li>
-                  <li class="breadcrumb-item small">
-                    <i class="fa fa-calendar-alt text-primary me-2"></i>3 Week
-                  </li>
-                </ol>
-              </div>
-              <div class="position-relative mt-auto">
-                <img class="img-fluid" src="img/courses-3.jpg" alt="" />
-                <div class="courses-overlay">
-                  <a class="btn btn-outline-primary border-2" href=""
-                    >Read More</a
-                  >
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-8 my-6 mb-0 wow fadeInUp" data-wow-delay="0.1s">
-            <div class="bg-primary text-center p-5">
-              <h1 class="mb-4">Make Appointment</h1>
-              <form>
-                <div class="row g-3">
-                  <div class="col-sm-6">
-                    <div class="form-floating">
-                      <input
-                        type="text"
-                        class="form-control border-0"
-                        id="gname"
-                        placeholder="Gurdian Name"
-                      />
-                      <label for="gname">Your Name</label>
+    <!-- ===== WHY US (two-column: image left, content right) ===== -->
+    <section class="ve-section ve-whyus-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Image Side -->
+                <div class="col-12 col-lg-5">
+                    <div class="ve-whyus-img-wrap wow fadeInLeft" data-wow-delay="100ms">
+                        <div class="ve-whyus-img-main bg-img" style="background-image:url(img/bg-img/5.jpg);"></div>
+                        <div class="ve-whyus-badge">
+                            <strong>12+</strong>
+                            <span>Years of Financial Excellence</span>
+                        </div>
                     </div>
-                  </div>
-                  <div class="col-sm-6">
-                    <div class="form-floating">
-                      <input
-                        type="email"
-                        class="form-control border-0"
-                        id="gmail"
-                        placeholder="Gurdian Email"
-                      />
-                      <label for="gmail">Your Email</label>
+                </div>
+                <!-- Content Side -->
+                <div class="col-12 col-lg-7 wow fadeInRight" data-wow-delay="200ms">
+                    <div class="ve-whyus-content">
+                        <span class="ve-section-tag">Why VaultEdge</span>
+                        <h2>A Smarter Way to Manage <span>Your Money</span></h2>
+                        <p>We combine deep financial expertise with cutting-edge technology to deliver outcomes that consistently outperform the market — all while keeping your interests first.</p>
+                        <div class="ve-checklist">
+                            <div class="ve-check-item">
+                                <i class="fa fa-check-circle"></i>
+                                <div><strong>Personalised Strategy</strong><p>Every plan is crafted specifically for your unique financial situation.</p></div>
+                            </div>
+                            <div class="ve-check-item">
+                                <i class="fa fa-check-circle"></i>
+                                <div><strong>Transparent Pricing</strong><p>No hidden fees. Clear, upfront pricing on every product and service.</p></div>
+                            </div>
+                            <div class="ve-check-item">
+                                <i class="fa fa-check-circle"></i>
+                                <div><strong>24/7 Expert Support</strong><p>Our advisors are always available when you need guidance the most.</p></div>
+                            </div>
+                        </div>
+                        <a href="about.html" class="ve-btn-primary mt-30">Discover Our Story</a>
                     </div>
-                  </div>
-                  <div class="col-sm-6">
-                    <div class="form-floating">
-                      <input
-                        type="text"
-                        class="form-control border-0"
-                        id="cname"
-                        placeholder="Child Name"
-                      />
-                      <label for="cname">Courses Type</label>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== COUNTERS ===== -->
+    <section class="ve-counter-section">
+        <div class="container">
+            <div class="ve-counter-grid">
+                <div class="ve-counter-item wow fadeInUp" data-wow-delay="100ms">
+                    <i class="fa fa-users"></i>
+                    <strong class="counter" data-count="50000">0</strong><span>+</span>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="ve-counter-item wow fadeInUp" data-wow-delay="200ms">
+                    <i class="fa fa-briefcase"></i>
+                    <strong class="counter" data-count="4200">0</strong><span>M+</span>
+                    <p>Assets Managed</p>
+                </div>
+                <div class="ve-counter-item wow fadeInUp" data-wow-delay="300ms">
+                    <i class="fa fa-globe"></i>
+                    <strong class="counter" data-count="30">0</strong><span>+</span>
+                    <p>Countries Served</p>
+                </div>
+                <div class="ve-counter-item wow fadeInUp" data-wow-delay="400ms">
+                    <i class="fa fa-trophy"></i>
+                    <strong class="counter" data-count="18">0</strong><span></span>
+                    <p>Industry Awards</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="ve-section ve-testimonials-section">
+        <div class="container">
+            <div class="ve-section-header text-center">
+                <span class="ve-section-tag">Client Stories</span>
+                <h2>What Our Clients <span>Say</span></h2>
+            </div>
+            <div class="ve-testi-grid">
+                <div class="ve-testi-card wow fadeInUp" data-wow-delay="100ms">
+                    <div class="ve-testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>"VaultEdge transformed how I manage my finances. My portfolio has grown by 22% in just 18 months. Incredible service!"</p>
+                    <div class="ve-testi-author">
+                        <div class="ve-testi-avatar bg-img" style="background-image:url(img/bg-img/32.jpg);"></div>
+                        <div><strong>Alex Morgan</strong><span>Entrepreneur</span></div>
                     </div>
-                  </div>
-                  <div class="col-sm-6">
-                    <div class="form-floating">
-                      <input
-                        type="text"
-                        class="form-control border-0"
-                        id="cage"
-                        placeholder="Child Age"
-                      />
-                      <label for="cage">Car Type</label>
+                </div>
+                <div class="ve-testi-card wow fadeInUp" data-wow-delay="250ms">
+                    <div class="ve-testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>"The retirement planning team at VaultEdge gave me total peace of mind. Professional, responsive, and results-driven."</p>
+                    <div class="ve-testi-author">
+                        <div class="ve-testi-avatar bg-img" style="background-image:url(img/bg-img/33.jpg);"></div>
+                        <div><strong>Sarah Patel</strong><span>Marketing Director</span></div>
                     </div>
-                  </div>
-                  <div class="col-12">
-                    <div class="form-floating">
-                      <textarea
-                        class="form-control border-0"
-                        placeholder="Leave a message here"
-                        id="message"
-                        style="height: 100px"
-                      ></textarea>
-                      <label for="message">Message</label>
+                </div>
+                <div class="ve-testi-card wow fadeInUp" data-wow-delay="400ms">
+                    <div class="ve-testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>"Switched from our old firm and couldn't be happier. Their tax advisory alone saved us thousands in the first year."</p>
+                    <div class="ve-testi-author">
+                        <div class="ve-testi-avatar bg-img" style="background-image:url(img/bg-img/14.jpg);"></div>
+                        <div><strong>James Liu</strong><span>Business Owner</span></div>
                     </div>
-                  </div>
-                  <div class="col-12">
-                    <button class="btn btn-dark w-100 py-3" type="submit">
-                      Submit
-                    </button>
-                  </div>
                 </div>
-              </form>
             </div>
-          </div>
         </div>
-      </div>
-    </div>
-    <!-- Services End -->
+    </section>
 
-    <!-- Team Start -->
-    <div class="container-fluid py-6">
-      <div class="container">
-        <div
-          class="text-center mx-auto mb-5 wow fadeInUp"
-          data-wow-delay="0.1s"
-          style="max-width: 500px"
-        >
-          <h6 class="text-primary text-uppercase mb-2">Meet publishnow team</h6>
-          <h1 class="display-6 mb-4">We Have Great Experience Of Driving</h1>
-        </div>
-        <div class="row g-0 team-items">
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-            <div class="team-item position-relative">
-              <div class="position-relative">
-                <img class="img-fluid" src="img/team-1.jpg" alt="" />
-                <div class="team-social text-center">
-                  <a
-                    class="btn btn-square btn-outline-primary border-2 m-1"
-                    href=""
-                    ><i class="fab fa-facebook-f"></i
-                  ></a>
-                  <a
-                    class="btn btn-square btn-outline-primary border-2 m-1"
-                    href=""
-                    ><i class="fab fa-twitter"></i
-                  ></a>
-                  <a
-                    class="btn btn-square btn-outline-primary border-2 m-1"
-                    href=""
-                    ><i class="fab fa-instagram"></i
-                  ></a>
+    <!-- ===== CTA BANNER ===== -->
+    <section class="ve-cta-banner bg-img" style="background-image:url(img/bg-img/6.jpg);">
+        <div class="ve-cta-overlay"></div>
+        <div class="container ve-cta-content">
+            <div class="row align-items-center">
+                <div class="col-12 col-lg-8">
+                    <h2>Ready to Take Control of Your <span>Financial Future?</span></h2>
+                    <p>Book a free 30-minute consultation with one of our certified financial advisors today.</p>
                 </div>
-              </div>
-              <div class="bg-light text-center p-4">
-                <h5 class="mt-2">Full Name</h5>
-                <span>Trainer</span>
-              </div>
+                <div class="col-12 col-lg-4 text-lg-right">
+                    <a href="contact.html" class="ve-btn-white">Book Free Consultation</a>
+                </div>
             </div>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-            <div class="team-item position-relative">
-              <div class="position-relative">
-                <img class="img-fluid" src="img/team-2.jpg" alt="" />
-                <div class="team-social text-center">
-                  <a
-                    class="btn btn-square btn-outline-primary border-2 m-1"
-                    href=""
-                    ><i class="fab fa-facebook-f"></i
-                  ></a>
-                  <a
-                    class="btn btn-square btn-outline-primary border-2 m-1"
-                    href=""
-                    ><i class="fab fa-twitter"></i
-                  ></a>
-                  <a
-                    class="btn btn-square btn-outline-primary border-2 m-1"
-                    href=""
-                    ><i class="fab fa-instagram"></i
-                  ></a>
-                </div>
-              </div>
-              <div class="bg-light text-center p-4">
-                <h5 class="mt-2">Full Name</h5>
-                <span>Trainer</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-            <div class="team-item position-relative">
-              <div class="position-relative">
-                <img class="img-fluid" src="img/team-3.jpg" alt="" />
-                <div class="team-social text-center">
-                  <a
-                    class="btn btn-square btn-outline-primary border-2 m-1"
-                    href=""
-                    ><i class="fab fa-facebook-f"></i
-                  ></a>
-                  <a
-                    class="btn btn-square btn-outline-primary border-2 m-1"
-                    href=""
-                    ><i class="fab fa-twitter"></i
-                  ></a>
-                  <a
-                    class="btn btn-square btn-outline-primary border-2 m-1"
-                    href=""
-                    ><i class="fab fa-instagram"></i
-                  ></a>
-                </div>
-              </div>
-              <div class="bg-light text-center p-4">
-                <h5 class="mt-2">Full Name</h5>
-                <span>Trainer</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
-            <div class="team-item position-relative">
-              <div class="position-relative">
-                <img class="img-fluid" src="img/team-4.jpg" alt="" />
-                <div class="team-social text-center">
-                  <a
-                    class="btn btn-square btn-outline-primary border-2 m-1"
-                    href=""
-                    ><i class="fab fa-facebook-f"></i
-                  ></a>
-                  <a
-                    class="btn btn-square btn-outline-primary border-2 m-1"
-                    href=""
-                    ><i class="fab fa-twitter"></i
-                  ></a>
-                  <a
-                    class="btn btn-square btn-outline-primary border-2 m-1"
-                    href=""
-                    ><i class="fab fa-instagram"></i
-                  ></a>
-                </div>
-              </div>
-              <div class="bg-light text-center p-4">
-                <h5 class="mt-2">Full Name</h5>
-                <span>Trainer</span>
-              </div>
-            </div>
-          </div>
         </div>
-      </div>
-    </div>
-    <!-- Team End -->
+    </section>
 
-    <!-- Testimonial Start -->
-    <div class="container-fluid py-6">
-      <div class="container">
-        <div
-          class="text-center mx-auto mb-5 wow fadeInUp"
-          data-wow-delay="0.1s"
-          style="max-width: 500px"
-        >
-          <h6 class="text-primary text-uppercase mb-2">Testimonial</h6>
-          <h1 class="display-6 mb-4">What Our Clients Say!</h1>
-        </div>
-        <div class="row justify-content-center">
-          <div class="col-lg-8 wow fadeInUp" data-wow-delay="0.1s">
-            <div class="owl-carousel testimonial-carousel">
-              <div class="testimonial-item text-center">
-                <div class="position-relative mb-5">
-                  <img
-                    class="img-fluid rounded-circle mx-auto"
-                    src="img/testimonial-1.jpg"
-                    alt=""
-                  />
-                  <div
-                    class="position-absolute top-100 start-50 translate-middle d-flex align-items-center justify-content-center bg-white rounded-circle"
-                    style="width: 60px; height: 60px"
-                  >
-                    <i class="fa fa-quote-left fa-2x text-primary"></i>
-                  </div>
-                </div>
-                <p class="fs-4">
-                  Dolores sed duo clita tempor justo dolor et stet lorem kasd
-                  labore dolore lorem ipsum. At lorem lorem magna ut et, nonumy
-                  et labore et tempor diam tempor erat.
-                </p>
-                <hr class="w-25 mx-auto" />
-                <h5>Client Name</h5>
-                <span>Profession</span>
-              </div>
-              <div class="testimonial-item text-center">
-                <div class="position-relative mb-5">
-                  <img
-                    class="img-fluid rounded-circle mx-auto"
-                    src="img/testimonial-2.jpg"
-                    alt=""
-                  />
-                  <div
-                    class="position-absolute top-100 start-50 translate-middle d-flex align-items-center justify-content-center bg-white rounded-circle"
-                    style="width: 60px; height: 60px"
-                  >
-                    <i class="fa fa-quote-left fa-2x text-primary"></i>
-                  </div>
-                </div>
-                <p class="fs-4">
-                  Dolores sed duo clita tempor justo dolor et stet lorem kasd
-                  labore dolore lorem ipsum. At lorem lorem magna ut et, nonumy
-                  et labore et tempor diam tempor erat.
-                </p>
-                <hr class="w-25 mx-auto" />
-                <h5>Client Name</h5>
-                <span>Profession</span>
-              </div>
-              <div class="testimonial-item text-center">
-                <div class="position-relative mb-5">
-                  <img
-                    class="img-fluid rounded-circle mx-auto"
-                    src="img/testimonial-3.jpg"
-                    alt=""
-                  />
-                  <div
-                    class="position-absolute top-100 start-50 translate-middle d-flex align-items-center justify-content-center bg-white rounded-circle"
-                    style="width: 60px; height: 60px"
-                  >
-                    <i class="fa fa-quote-left fa-2x text-primary"></i>
-                  </div>
-                </div>
-                <p class="fs-4">
-                  Dolores sed duo clita tempor justo dolor et stet lorem kasd
-                  labore dolore lorem ipsum. At lorem lorem magna ut et, nonumy
-                  et labore et tempor diam tempor erat.
-                </p>
-                <hr class="w-25 mx-auto" />
-                <h5>Client Name</h5>
-                <span>Profession</span>
-              </div>
+    <!-- ===== LATEST INSIGHTS ===== -->
+    <section class="ve-section ve-insights-section">
+        <div class="container">
+            <div class="ve-section-header text-center">
+                <span class="ve-section-tag">Blog &amp; News</span>
+                <h2>Latest Financial <span>Insights</span></h2>
+                <p>Stay ahead with expert commentary, market analysis, and actionable financial tips.</p>
             </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- Testimonial End -->
-
-    <!-- Footer Start -->
-    <div
-      class="container-fluid bg-dark text-light footer my-6 mb-0 py-6 wow fadeIn"
-      data-wow-delay="0.1s"
-    >
-      <div class="container">
-        <div class="row g-5">
-          <div class="col-lg-4 col-md-6">
-            <h4 class="text-white mb-4">Get In Touch</h4>
-            <h2 class="text-primary mb-4">
-              <i class="fa fa-car text-white me-2"></i>Publish Now
-            </h2>
-            <p class="mb-2">
-              <i class="fa fa-map-marker-alt me-3"></i>123 Street, Global
-            </p>
-            <p class="mb-2">
-              <i class="fa fa-phone-alt me-3"></i>+20 101 257 2577
-            </p>
-            <p class="mb-2">
-              <i class="fa fa-envelope me-3"></i>publishnow10@gmail.com
-            </p>
-          </div>
-          <div class="col-lg-4 col-md-6">
-            <h4 class="text-light mb-4">Quick Links</h4>
-            <a class="btn btn-link" href="">About Us</a>
-            <a class="btn btn-link" href="">Contact Us</a>
-            <a class="btn btn-link" href="">Our Services</a>
-            <a class="btn btn-link" href="">Terms & Condition</a>
-            <a class="btn btn-link" href="">Support</a>
-          </div>
-          <div class="col-lg-4 col-md-6">
-            <h4 class="text-light mb-4">Newsletter</h4>
-            <form action="">
-              <div class="input-group">
-                <input
-                  type="text"
-                  class="form-control p-3 border-0"
-                  placeholder="publishnow10@gmail.com"
-                />
-                <button class="btn btn-primary">Sign Up</button>
-              </div>
-            </form>
-            <h6 class="text-white mt-4 mb-3">Follow Us</h6>
-            <div class="d-flex pt-2">
-              <a class="btn btn-square btn-outline-light me-1" href=""
-                ><i class="fab fa-twitter"></i
-              ></a>
-              <a class="btn btn-square btn-outline-light me-1" href=""
-                ><i class="fab fa-facebook-f"></i
-              ></a>
-              <a class="btn btn-square btn-outline-light me-1" href=""
-                ><i class="fab fa-youtube"></i
-              ></a>
-              <a class="btn btn-square btn-outline-light me-0" href=""
-                ><i class="fab fa-linkedin-in"></i
-              ></a>
+            <div class="row">
+                <div class="col-12 col-md-4 wow fadeInUp" data-wow-delay="100ms">
+                    <div class="ve-insight-card">
+                        <div class="ve-insight-img bg-img" style="background-image:url(img/bg-img/10.jpg);"></div>
+                        <div class="ve-insight-body">
+                            <span class="ve-insight-cat">Investment</span>
+                            <h5><a href="single-post.html">5 Smart Investment Strategies for 2025</a></h5>
+                            <p>Discover the top strategies seasoned investors are using to grow wealth in volatile markets.</p>
+                            <div class="ve-insight-meta">
+                                <span><i class="fa fa-calendar"></i> April 26</span>
+                                <a href="single-post.html">Read More <i class="fa fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 wow fadeInUp" data-wow-delay="250ms">
+                    <div class="ve-insight-card">
+                        <div class="ve-insight-img bg-img" style="background-image:url(img/bg-img/11.jpg);"></div>
+                        <div class="ve-insight-body">
+                            <span class="ve-insight-cat">Credit</span>
+                            <h5><a href="single-post.html">Understanding Your Credit Score in 2025</a></h5>
+                            <p>Learn the key factors that influence your credit score and how to improve it fast.</p>
+                            <div class="ve-insight-meta">
+                                <span><i class="fa fa-calendar"></i> April 20</span>
+                                <a href="single-post.html">Read More <i class="fa fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 wow fadeInUp" data-wow-delay="400ms">
+                    <div class="ve-insight-card">
+                        <div class="ve-insight-img bg-img" style="background-image:url(img/bg-img/12.jpg);"></div>
+                        <div class="ve-insight-body">
+                            <span class="ve-insight-cat">Savings</span>
+                            <h5><a href="single-post.html">Building Wealth in Your 30s — A Full Guide</a></h5>
+                            <p>The financial habits and investment moves that set you up for lifelong prosperity.</p>
+                            <div class="ve-insight-meta">
+                                <span><i class="fa fa-calendar"></i> April 14</span>
+                                <a href="single-post.html">Read More <i class="fa fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-          </div>
         </div>
-      </div>
-    </div>
-    <!-- Footer End -->
+    </section>
 
-    <!-- Copyright Start -->
-    <div
-      class="container-fluid copyright text-light py-4 wow fadeIn"
-      data-wow-delay="0.1s"
-    >
-      <div class="container">
-        <div class="row">
-          <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-            &copy; <a href="#">Publish Now</a>, All Right Reserved.
-          </div>
-          <div class="col-md-6 text-center text-md-end">
-            <!--/*** The author’s attribution link must remain intact in the template. ***/-->
-            <!--/*** If you wish to remove this credit link, please purchase the Pro Version . ***/-->
-            Designed By <a href="https://htmlcodex.com">HTML Codex</a>
-          </div>
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="ve-newsletter-section">
+        <div class="container">
+            <div class="ve-newsletter-wrap">
+                <div class="ve-nl-left">
+                    <i class="fa fa-envelope-o"></i>
+                    <div>
+                        <h3>Stay Ahead of the Markets</h3>
+                        <p>Weekly insights, tips, and exclusive offers — straight to your inbox.</p>
+                    </div>
+                </div>
+                <div class="ve-nl-right">
+                    <form class="ve-nl-form" action="#" method="post">
+                        <input type="email" placeholder="Enter your email address" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
         </div>
-      </div>
-    </div>
-    <!-- Copyright End -->
+    </section>
 
-    <!-- Back to Top -->
-    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"
-      ><i class="bi bi-arrow-up"></i
-    ></a>
+    <!-- ===== FOOTER (dark, 4-column) ===== -->
+    <footer class="ve-footer">
+        <div class="container">
+            <div class="row">
+                <!-- Col 1: Brand -->
+                <div class="col-12 col-sm-6 col-lg-4 mb-50">
+                    <div class="ve-footer-brand">
+                        <a href="index.html" class="ve-footer-logo">
+                            <span class="ve-logo-icon">V</span>
+                            <span class="ve-logo-text">Vault<strong>Edge</strong></span>
+                        </a>
+                        <p>Empowering individuals and businesses with intelligent financial strategies since 2012.</p>
+                        <div class="ve-social">
+                            <a href="#"><i class="fa fa-facebook"></i></a>
+                            <a href="#"><i class="fa fa-twitter"></i></a>
+                            <a href="#"><i class="fa fa-linkedin"></i></a>
+                            <a href="#"><i class="fa fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Col 2: Quick Links -->
+                <div class="col-12 col-sm-6 col-lg-2 mb-50">
+                    <h5 class="ve-footer-title">Quick Links</h5>
+                    <ul class="ve-footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="post.html">Insights</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Col 3: Services -->
+                <div class="col-12 col-sm-6 col-lg-3 mb-50">
+                    <h5 class="ve-footer-title">Our Services</h5>
+                    <ul class="ve-footer-links">
+                        <li><a href="#">Investment Planning</a></li>
+                        <li><a href="#">Wealth Management</a></li>
+                        <li><a href="#">Retirement Plans</a></li>
+                        <li><a href="#">Tax Advisory</a></li>
+                        <li><a href="#">Risk Management</a></li>
+                    </ul>
+                </div>
+                <!-- Col 4: Contact -->
+                <div class="col-12 col-sm-6 col-lg-3 mb-50">
+                    <h5 class="ve-footer-title">Get In Touch</h5>
+                    <ul class="ve-footer-contact">
+                        <li><i class="fa fa-map-marker"></i> 42 Harbor View, San Francisco, CA</li>
+                        <li><i class="fa fa-phone"></i> +1 800 555 0199</li>
+                        <li><i class="fa fa-envelope"></i> hello@vaultedge.com</li>
+                        <li><i class="fa fa-clock-o"></i> Mon–Fri, 9am – 6pm</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
 
-    <!-- JavaScript Libraries -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="lib/wow/wow.min.js"></script>
-    <script src="lib/easing/easing.min.js"></script>
-    <script src="lib/waypoints/waypoints.min.js"></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+        <!-- Footer Bottom Bar -->
+        <div class="ve-footer-bottom">
+            <div class="container">
+                <div class="ve-footer-bottom-inner">
+                    <p>Copyright &copy; <script>document.write(new Date().getFullYear());</script> VaultEdge. All Rights Reserved <a href="https://github.com/Rabina-Vishwakarma/" class="text-white" target="_blank">Rabina Vishwakarma</a> • Distributed by <a href="https://themewagon.com" class="text-white" target="_blank">ThemeWagon</a></p>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
 
-    <!-- Template Javascript -->
-    <script src="js/main.js"></script>
-  </body>
+    <!-- Scripts -->
+    <script src="js/jquery/jquery-2.2.4.min.js"></script>
+    <script src="js/bootstrap/popper.min.js"></script>
+    <script src="js/bootstrap/bootstrap.min.js"></script>
+    <script src="js/plugins/plugins.js"></script>
+    <script src="js/active.js"></script>
+    <script src="js/vaultedge.js"></script>
+</body>
 </html>
